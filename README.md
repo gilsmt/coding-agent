@@ -41,6 +41,7 @@ Good design is iterative.
 - [github.com/anomalyco/opencode](https://github.com/anomalyco/opencode)
 - [github.com/earendil-works/pi](https://github.com/earendil-works/pi)
 - [github.com/vercel-labs/fx](https://github.com/vercel-labs/fx)
+- [github.com/SWE-agent/mini-swe-agent](https://https://github.com/SWE-agent/mini-swe-agent)
 
 ## Related
 
