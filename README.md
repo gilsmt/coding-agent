@@ -27,8 +27,8 @@ See [SPEC.md](SPEC.md)
 
 ## Roadmap
 
-[ ] Secure Sandboxing (filesystem, shell, repo, builds, tests...)
-[ ] (Cloud) Orchestration
+- Secure Sandboxing (filesystem, shell, repo, builds, tests...)
+- (Cloud) Orchestration
 
 This kind of system can also be adapted and scaled to create fleets for agentic software factories, as seen in [openai/symphony](https://github.com/openai/symphony).
 
