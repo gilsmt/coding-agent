@@ -1,7 +1,5 @@
 {
     "name": "coding-agent",
     "version": "0.0.0",
-    "dependencies": {
-        "openai": "^7.53.0"
-    }
+    "private": true
 }
